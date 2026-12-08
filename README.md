@@ -1,8 +1,8 @@
 # One Packet, One Genius Upgrade
 
 [![make.fun](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
-[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/rank.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
-[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/reward.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/kertsada-cyber-crime/one-packet-upgrade/rank.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
+[![reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8/kertsada-cyber-crime/one-packet-upgrade/reward.svg)](https://make.fun/c/u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8)
 
 ## About
 
